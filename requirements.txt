@@ -1,0 +1,2 @@
+# Requires: eternal-potential
+# (Not available on PyPI)
